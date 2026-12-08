@@ -74,6 +74,10 @@ The `level` field in the issue records is the tool's own label. The paper applie
 | scrape_usa_all.py | Wikidata SPARQL collection for the United States (the ProPublica and IRS sources in the script were not used in the paper) |
 | scrape_irl_directory.py | collection of the Irish member directory, URLs only |
 
+## wave2/
+
+A second audit of the same frame, run on 8 December 2026 with the unchanged checker. `wave2/results/` holds one file per country with the same names and record format as `results/`, and `wave2/wave_comparison.json` compares the two waves per country and overall. Of the 161,220 frame records, 133,297 were audited in the second wave (135,604 in the first), and 17.3 percent were unreachable (15.9 percent in the first). `wave2/README.md` describes how the wave was run and the differences from the first wave to keep in mind.
+
 ## Reproducing the paper's tables
 
 ```
@@ -101,7 +105,7 @@ python validation/run_axe_validation.py
 python validation/compare_ward_axe.py
 ```
 
-Websites change, so a re-run will not reproduce the counts exactly. The results files in this repository are the ones the paper reports.
+Websites change, so a re-run will not reproduce the counts exactly. The files in `results/` are the ones the paper reports, and `wave2/` holds a later re-run of the whole frame.
 
 ## What WARD evaluates
 

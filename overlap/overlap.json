@@ -1,0 +1,171 @@
+{
+ "all": {
+  "records": 161220,
+  "tranco_1m": 14029,
+  "tranco_1m_pct": 8.7,
+  "tranco_100k": 4903,
+  "tranco_100k_pct": 3.04,
+  "crux_1m_host": 4421,
+  "crux_1m_host_pct": 2.74,
+  "crux_1m_domain": 7309,
+  "crux_1m_domain_pct": 4.53,
+  "either_1m": 14403,
+  "either_1m_pct": 8.93
+ },
+ "own_domain": {
+  "records": 152178,
+  "tranco_1m": 7582,
+  "tranco_1m_pct": 4.98,
+  "tranco_100k": 1656,
+  "tranco_100k_pct": 1.09,
+  "crux_1m_host": 2499,
+  "crux_1m_host_pct": 1.64,
+  "crux_1m_domain": 3215,
+  "crux_1m_domain_pct": 2.11,
+  "either_1m": 7897,
+  "either_1m_pct": 5.19
+ },
+ "shared_domain": {
+  "records": 9042,
+  "tranco_1m": 6447,
+  "tranco_1m_pct": 71.3,
+  "tranco_100k": 3247,
+  "tranco_100k_pct": 35.91,
+  "crux_1m_host": 1922,
+  "crux_1m_host_pct": 21.26,
+  "crux_1m_domain": 4094,
+  "crux_1m_domain_pct": 45.28,
+  "either_1m": 6506,
+  "either_1m_pct": 71.95
+ },
+ "by_country_own_domain": {
+  "uk": {
+   "records": 78376,
+   "tranco_1m": 2081,
+   "tranco_1m_pct": 2.66,
+   "tranco_100k": 363,
+   "tranco_100k_pct": 0.46,
+   "crux_1m_host": 892,
+   "crux_1m_host_pct": 1.14,
+   "crux_1m_domain": 1036,
+   "crux_1m_domain_pct": 1.32,
+   "either_1m": 2212,
+   "either_1m_pct": 2.82
+  },
+  "aus": {
+   "records": 34880,
+   "tranco_1m": 594,
+   "tranco_1m_pct": 1.7,
+   "tranco_100k": 115,
+   "tranco_100k_pct": 0.33,
+   "crux_1m_host": 215,
+   "crux_1m_host_pct": 0.62,
+   "crux_1m_domain": 360,
+   "crux_1m_domain_pct": 1.03,
+   "either_1m": 677,
+   "either_1m_pct": 1.94
+  },
+  "usa": {
+   "records": 21513,
+   "tranco_1m": 4701,
+   "tranco_1m_pct": 21.85,
+   "tranco_100k": 1139,
+   "tranco_100k_pct": 5.29,
+   "crux_1m_host": 1292,
+   "crux_1m_host_pct": 6.01,
+   "crux_1m_domain": 1686,
+   "crux_1m_domain_pct": 7.84,
+   "either_1m": 4766,
+   "either_1m_pct": 22.15
+  },
+  "nz": {
+   "records": 15506,
+   "tranco_1m": 151,
+   "tranco_1m_pct": 0.97,
+   "tranco_100k": 30,
+   "tranco_100k_pct": 0.19,
+   "crux_1m_host": 73,
+   "crux_1m_host_pct": 0.47,
+   "crux_1m_domain": 101,
+   "crux_1m_domain_pct": 0.65,
+   "either_1m": 174,
+   "either_1m_pct": 1.12
+  },
+  "irl": {
+   "records": 1903,
+   "tranco_1m": 55,
+   "tranco_1m_pct": 2.89,
+   "tranco_100k": 9,
+   "tranco_100k_pct": 0.47,
+   "crux_1m_host": 27,
+   "crux_1m_host_pct": 1.42,
+   "crux_1m_domain": 32,
+   "crux_1m_domain_pct": 1.68,
+   "either_1m": 68,
+   "either_1m_pct": 3.57
+  }
+ },
+ "distinct_registrable_domains": 154265,
+ "most_shared_domains": [
+  [
+   "wordpress.com",
+   462
+  ],
+  [
+   "weebly.com",
+   385
+  ],
+  [
+   "nsw.gov.au",
+   274
+  ],
+  [
+   "u3asite.uk",
+   227
+  ],
+  [
+   "foodbank.org.uk",
+   158
+  ],
+  [
+   "btck.co.uk",
+   143
+  ],
+  [
+   "gmail.com",
+   101
+  ],
+  [
+   "unitingchurch.org.au",
+   86
+  ],
+  [
+   "uca.org.au",
+   80
+  ],
+  [
+   "webs.com",
+   78
+  ],
+  [
+   "wix.com",
+   70
+  ],
+  [
+   "onesuffolk.net",
+   58
+  ],
+  [
+   "facebook.com",
+   54
+  ],
+  [
+   "cam.ac.uk",
+   54
+  ],
+  [
+   "lutheran.org.au",
+   53
+  ]
+ ]
+}

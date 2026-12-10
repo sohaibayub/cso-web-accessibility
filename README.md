@@ -78,6 +78,10 @@ The `level` field in the issue records is the tool's own label. The paper applie
 
 A second audit of the same frame, run on 8 December 2026 with the unchanged checker. `wave2/results/` holds one file per country with the same names and record format as `results/`, and `wave2/wave_comparison.json` compares the two waves per country and overall. Of the 161,220 frame records, 133,297 were audited in the second wave (135,604 in the first), and 17.3 percent were unreachable (15.9 percent in the first). `wave2/README.md` describes how the wave was run and the differences from the first wave to keep in mind.
 
+## overlap/
+
+A comparison of the frame with two traffic-based lists, the Tranco top one million domains and the Chrome UX Report top one million origins. Of the 161,220 frame records, 8.9 percent have a domain in either list, and 5.2 percent when domains shared between organizations are set aside. `overlap/README.md` gives the method, the list versions, and the command to repeat it.
+
 ## Reproducing the paper's tables
 
 ```
